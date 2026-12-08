@@ -351,6 +351,23 @@ html[data-lang="eu"] [data-set-lang="eu"] {
     opacity: 0.65;
 }
 
+/* Dates : flyers entiers (formats variés), cadre commun */
+
+.releases.dates {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+}
+
+.releases.dates img,
+.releases.dates .noflyer {
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+}
+
+.releases.dates .noflyer {
+    display: block;
+    background: #111;
+}
+
 /* Projets */
 
 .block h4.sub {
